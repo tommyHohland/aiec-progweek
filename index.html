@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0d29">
+  <meta name="description" content="Студенческий турнир клуба «Инфогений» по программированию на C++. Этапы, четыре задачи спринта, правила оценки и материалы для печати.">
+  <title>Сила скриптов — турнир по C++ клуба «Инфогений»</title>
+  <link rel="icon" href="assets/swords.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="download" viewBox="0 0 18 18">
+      <path d="M8 1h2v8h2V7h2v2h-2v2h-2v2H8v-2H6V9H4V7h2v2h2zM1 12h2v3h12v-3h2v5H1z"/>
+    </symbol>
+    <symbol id="down" viewBox="0 0 16 16">
+      <path d="M1 5h2v2H1zm2 2h2v2H3zm2 2h2v2H5zm2 2h2v2H7zm2-2h2v2H9zm2-2h2v2h-2zm2-2h2v2h-2z"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 18 18">
+      <path d="M8 2h2v10h2v-2h2V8h2v2h-2v2h-2v2h-2v2H8v-2H6v-2H4v-2H2V8h2v2h2v2h2z"/>
+    </symbol>
+    <symbol id="heart" viewBox="0 0 13 12">
+      <path fill="#b12b43" d="M1 2h4v1h3V2h4v1h1v4h-1v1h-1v1h-1v1H9v1H8v1H5v-1H4v-1H3V9H2V8H1V7H0V3h1z"/>
+      <path fill="#ff5358" d="M1 1h1V0h3v1h1v1h1V1h1V0h3v1h1v1h1v3h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v-1H5V9H4V8H3V7H2V6H1V5H0V2h1z"/>
+      <path fill="#ffbec0" d="M2 2h2v1H3v1H2z"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Инфогений, к началу страницы">
+        <img src="assets/swords.svg" alt="" width="40" height="40">
+        Инфогений
+      </a>
+      <button class="menu-toggle" aria-label="Меню" aria-expanded="false" aria-controls="menu" hidden>
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" aria-label="По сайту">
+        <a href="#stages">Этапы турнира</a>
+        <a href="#tasks">Задачи</a>
+        <a href="#scoring">Оценивание</a>
+        <a href="#materials">Материалы</a>
+      </nav>
+      <a class="button secondary header-file" href="files/sila-skriptov.pdf" download aria-label="Скачать PDF с задачами и бланками">
+        <svg class="icon" aria-hidden="true"><use href="#download"/></svg> Скачать PDF
+      </a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <img class="scene" src="assets/quest.webp" fetchpriority="high" width="1962" height="801" alt="Программист с мечом и знаком кода на спине смотрит на замок в горах">
+      <div class="wrap hero-inner">
+        <div class="date-place">
+          <time datetime="2026-02-19">
+            <svg class="icon" viewBox="0 0 18 18" aria-hidden="true">
+              <path fill-rule="evenodd" d="M1 3h3V1h2v2h6V1h2v2h3v14H1zm2 2v2h12V5h-1v1h-2V5H6v1H4V5zm0 4v6h12V9zm2 2h2v2H5zm3 0h2v2H8zm3 0h2v2h-2z"/>
+            </svg>
+            19 февраля 2026
+          </time>
+          <span>
+            <svg class="icon" viewBox="0 0 18 18" aria-hidden="true">
+              <path fill-rule="evenodd" d="M6 1h6v1h2v2h1v6h-1v2h-2v2h-2v2H8v-2H6v-2H4v-2H3V4h1V2h2zm1 4v1H6v3h1v1h4V9h1V6h-1V5z"/>
+            </svg>
+            Барнаул, АПЭК
+          </span>
+        </div>
+        <h1 id="title"><img src="assets/title.svg" width="790" height="260" alt="Сила скриптов"></h1>
+        <p>Командный турнир по&nbsp;программированию на&nbsp;C++ для&nbsp;студентов 2–4&nbsp;курсов</p>
+        <div class="actions">
+          <a class="button primary" href="#tasks">
+            <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 1h2v1h2v1h2v1h2v1h2v1h2v4h-2v1h-2v1h-2v1H6v1H4v1H2z"/></svg>
+            К задачам
+          </a>
+          <a class="button secondary" href="#stages">Этапы турнира <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <div class="facts">
+      <dl class="wrap">
+        <div>
+          <dt><img src="assets/team.svg" width="56" height="48" alt="">В команде</dt>
+          <dd>3 человека</dd>
+        </div>
+        <div>
+          <dt><img src="assets/hourglass.svg" width="48" height="48" alt="">На турнир</dt>
+          <dd>90 минут</dd>
+        </div>
+        <div>
+          <dt><img src="assets/flag.svg" width="48" height="48" alt="">До победы</dt>
+          <dd>3 этапа</dd>
+        </div>
+        <div>
+          <dt><img src="assets/cup.svg" width="48" height="48" alt="">Максимум</dt>
+          <dd>95 баллов</dd>
+        </div>
+      </dl>
+    </div>
+
+    <section class="wrap split section" id="stages">
+      <div class="intro">
+        <h2>Этапы турнира</h2>
+        <p>Жеребьёвка объединяет студентов в&nbsp;тройки. Команда выбирает капитана, который распределяет задачи и&nbsp;представляет решение жюри.</p>
+        <div class="lives" aria-hidden="true"><svg><use href="#heart"/></svg><svg><use href="#heart"/></svg><svg><use href="#heart"/></svg></div>
+      </div>
+      <ol class="stages">
+        <li>
+          <h3>Спринт алгоритмистов</h3>
+          <p>Решите как можно больше из&nbsp;четырёх задач на&nbsp;C++. За&nbsp;каждую вы получите баллы, только если программа пройдёт все тесты.</p>
+        </li>
+        <li>
+          <h3>Битва ревьюеров</h3>
+          <p>Обменяйтесь кодом с&nbsp;другой командой. Найдите ошибки, оцените сложность алгоритма и&nbsp;предложите правки. Заполните <a href="files/review.pdf" download>бланк код-ревью</a> и&nbsp;за&nbsp;<span class="time-limit">1–2&nbsp;минуты</span> представьте выводы.</p>
+        </li>
+        <li>
+          <h3>Финальная битва</h3>
+          <p>Три команды с&nbsp;наибольшей суммой баллов после ревью решают одну новую задачу. На&nbsp;защите у&nbsp;каждой команды две минуты, чтобы объяснить выбор алгоритма.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="tasks" class="tasks section">
+      <div class="wrap">
+        <div class="section-top">
+          <h2>Задачи спринта</h2>
+          <a class="file-link" href="files/tasks.pdf" download>
+            <svg class="icon" aria-hidden="true"><use href="#download"/></svg>Условия в PDF
+          </a>
+        </div>
+        <div class="task-book">
+          <div class="task-list" role="group" aria-label="Задачи спринта">
+            <a href="#islands"><span>А</span>Острова <small>5 баллов</small></a>
+            <a href="#reverse"><span>Б</span>Число наоборот <small>10 баллов</small></a>
+            <a href="#roman"><span>В</span>Римские числа <small>15 баллов</small></a>
+            <a href="#lists"><span>Г</span>Слияние списков <small>20 баллов</small></a>
+          </div>
+          <div class="statements">
+            <div class="statement" id="islands">
+              <h3>Острова</h3>
+              <p>В&nbsp;матрице из&nbsp;нулей и&nbsp;единиц единица обозначает сушу, ноль&nbsp;— воду. Посчитайте острова. Участки суши образуют один остров, если у&nbsp;них есть общая сторона. Касание по&nbsp;диагонали не&nbsp;считается.</p>
+              <p>За&nbsp;краями матрицы везде вода. Если суши нет, верните&nbsp;0.</p>
+              <div class="example">
+                <div><h4>Пример ввода</h4><pre>1 1 0 0 0
+1 0 0 1 1
+0 0 1 0 0
+0 0 1 0 0</pre></div>
+                <div><h4>Вывод</h4><pre>3</pre></div>
+              </div>
+            </div>
+            <div class="statement" id="reverse">
+              <h3>Число наоборот</h3>
+              <p>Разверните цифры целого 32-битного числа в&nbsp;обратном порядке, сохранив знак. Ведущие нули в&nbsp;ответе опустите.</p>
+              <p>Если результат выходит за&nbsp;пределы диапазона от&nbsp;−2&thinsp;147&thinsp;483&thinsp;648 до&nbsp;2&thinsp;147&thinsp;483&thinsp;647, верните&nbsp;0.</p>
+              <div class="example">
+                <div><h4>Пример ввода</h4><pre>-120</pre></div>
+                <div><h4>Вывод</h4><pre>-21</pre></div>
+              </div>
+            </div>
+            <div class="statement" id="roman">
+              <h3>Римские числа</h3>
+              <p>Запишите целое число римскими цифрами. Используйте семь символов и&nbsp;их значения.</p>
+              <dl class="roman">
+                <div><dt>I</dt><dd>1</dd></div><div><dt>V</dt><dd>5</dd></div><div><dt>X</dt><dd>10</dd></div><div><dt>L</dt><dd>50</dd></div><div><dt>C</dt><dd>100</dd></div><div><dt>D</dt><dd>500</dd></div><div><dt>M</dt><dd>1000</dd></div>
+              </dl>
+              <div class="example">
+                <div><h4>Пример ввода</h4><pre>1994</pre></div>
+                <div><h4>Вывод</h4><pre>MCMXCIV</pre></div>
+              </div>
+            </div>
+            <div class="statement" id="lists">
+              <h3>Слияние списков</h3>
+              <p>Дан массив из&nbsp;<var>k</var> связанных списков. В&nbsp;каждом списке значения уже отсортированы по&nbsp;возрастанию.</p>
+              <p>Объедините все списки в&nbsp;один отсортированный связанный список и&nbsp;верните его. Сохраните все повторяющиеся значения.</p>
+              <div class="example">
+                <div><h4>Пример ввода</h4><pre>[1, 4, 5]
+[1, 3, 4]
+[2, 6]</pre></div>
+                <div><h4>Вывод</h4><pre>[1, 1, 2, 3, 4, 4, 5, 6]</pre></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="scoring" class="wrap split section">
+      <div class="intro">
+        <h2>Оценивание</h2>
+        <p>Жюри складывает баллы за&nbsp;все три этапа. Побеждает команда с&nbsp;наибольшей суммой.</p>
+      </div>
+      <div class="scores">
+        <details>
+          <summary>Спринт <span>50 баллов</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary>
+          <dl>
+            <div><dt>А. Острова</dt><dd>5</dd></div>
+            <div><dt>Б. Число наоборот</dt><dd>10</dd></div>
+            <div><dt>В. Римские числа</dt><dd>15</dd></div>
+            <div><dt>Г. Слияние списков</dt><dd>20</dd></div>
+          </dl>
+          <p>За частичное решение баллы не&nbsp;начисляются.</p>
+        </details>
+        <details>
+          <summary>Код-ревью <span>15 баллов</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary>
+          <dl>
+            <div><dt>Поиск ошибок и способы их исправить</dt><dd>0–4</dd></div>
+            <div><dt>Сложность алгоритма и оптимизация</dt><dd>0–4</dd></div>
+            <div><dt>Читаемость и стиль C++</dt><dd>0–4</dd></div>
+            <div><dt>Устное выступление</dt><dd>0–3</dd></div>
+          </dl>
+          <p>Жюри оценивает работу ревьюеров. Оценки, которые они ставят чужому коду в&nbsp;бланке, в&nbsp;турнирный счёт не&nbsp;входят.</p>
+        </details>
+        <details>
+          <summary>Финал <span>30 баллов</span><svg class="icon" aria-hidden="true"><use href="#down"/></svg></summary>
+          <dl>
+            <div><dt>Прохождение всех тестов</dt><dd>10</dd></div>
+            <div><dt>Скорость сдачи решения</dt><dd>до 10</dd></div>
+            <div><dt>Качество кода и защита</dt><dd>до 10</dd></div>
+          </dl>
+          <p>Первое верное решение приносит 10&nbsp;баллов за&nbsp;скорость, второе&nbsp;— 7, третье&nbsp;— 5. Если программа не&nbsp;прошла тесты, баллов за&nbsp;скорость нет.</p>
+        </details>
+        <div class="total">Максимум <strong>95 баллов</strong></div>
+      </div>
+    </section>
+
+    <section class="materials section" id="materials">
+      <div class="wrap split">
+        <div class="intro">
+          <h2>Материалы</h2>
+          <p>Три листа формата A4 для&nbsp;участников и&nbsp;жюри. Каждый можно распечатать отдельно.</p>
+          <a class="button primary" href="files/sila-skriptov.pdf" download><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Скачать всё в PDF</a>
+        </div>
+        <div class="downloads">
+          <a href="files/tasks.pdf" download>Условия четырёх задач <span>PDF</span><svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
+          <a href="files/review.pdf" download>Бланк код-ревью <span>PDF</span><svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
+          <a href="files/score.pdf" download>Ведомость жюри <span>PDF</span><svg class="icon" aria-hidden="true"><use href="#download"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="assets/swords.svg" alt="" width="36" height="36">Инфогений</a>
+      <p>Алтайский промышленно-экономический колледж<br>Авторы методической разработки — Н. А. Марченко и А. А. Подаруев</p>
+      <a class="up" href="#top">Наверх <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

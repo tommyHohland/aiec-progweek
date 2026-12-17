@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 79 26" shape-rendering="crispEdges">
+  <title>Сила скриптов</title>
+  <defs>
+    <!-- Глифы вписаны в сетку 9 × 11. -->
+    <path id="s" d="M2 0H8V1H9V4H6V2H3V9H6V7H9V10H8V11H2V10H1V9H0V2H1V1H2Z"/>
+    <path id="i" d="M0 0H3V5H4V4H5V3H6V0H9V11H6V6H5V7H4V8H3V11H0Z"/>
+    <path id="l" d="M2 0H9V11H6V2H4V8H3V10H2V11H0V8H1V3H2Z"/>
+    <path id="a" fill-rule="evenodd" d="M2 0H7V1H8V2H9V11H6V8H3V11H0V2H1V1H2ZM3 2V6H6V2Z"/>
+    <path id="k" d="M0 0H3V4H5V2H6V0H9V3H8V4H7V5H6V6H7V7H8V8H9V11H6V9H5V7H3V11H0Z"/>
+    <path id="r" fill-rule="evenodd" d="M0 0H8V1H9V6H8V7H3V11H0ZM3 2V5H6V2Z"/>
+    <path id="p" d="M0 0H9V11H6V2H3V11H0Z"/>
+    <path id="t" d="M0 0H9V2.5H6V11H3V2.5H0Z"/>
+    <path id="o" fill-rule="evenodd" d="M2 0H7V1H8V2H9V9H8V10H7V11H2V10H1V9H0V2H1V1H2ZM3 2V9H6V2Z"/>
+    <path id="v" fill-rule="evenodd" d="M0 0H7V1H8V2H9V4.5H8V5H7V6H8V6.5H9V10H8V11H0ZM3 2V4.5H6V2ZM3 6.5V9H6V6.5Z"/>
+    <g id="line1">
+      <use xlink:href="#s"/>
+      <use xlink:href="#i" x="10"/>
+      <use xlink:href="#l" x="20"/>
+      <use xlink:href="#a" x="30"/>
+    </g>
+    <g id="line2">
+      <use xlink:href="#s"/>
+      <use xlink:href="#k" x="10"/>
+      <use xlink:href="#r" x="20"/>
+      <use xlink:href="#i" x="30"/>
+      <use xlink:href="#p" x="40"/>
+      <use xlink:href="#t" x="50"/>
+      <use xlink:href="#o" x="60"/>
+      <use xlink:href="#v" x="70"/>
+    </g>
+  </defs>
+  <use xlink:href="#line1" y="1" fill="#827cb9"/>
+  <use xlink:href="#line1" fill="#fffbf0"/>
+  <use xlink:href="#line2" y="15" fill="#c75c2b"/>
+  <use xlink:href="#line2" y="14" fill="#ffcf4b"/>
+</svg>
